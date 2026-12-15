@@ -1,0 +1,10 @@
+{
+  "id": 193428446,
+  "created_at": "2026-12-15T22:35:56.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["energypal", "multimod", "geoscales", "timescales", "nestedscales", "glpsol"]
+}
