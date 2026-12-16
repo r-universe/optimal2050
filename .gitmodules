@@ -1,7 +1,13 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/optimal2050/optimal2050.r-universe.dev
 	branch = HEAD
+[submodule "energypal"]
+	path = energypal
+	url = https://github.com/optimal2050/energypal
+[submodule "geoscales"]
+	path = geoscales
+	url = https://github.com/optimal2050/geoscales
 [submodule "glpsol"]
 	path = glpsol
 	url = https://github.com/optimal2050/glpsol
@@ -11,3 +17,6 @@
 [submodule "nestedscales"]
 	path = nestedscales
 	url = https://github.com/optimal2050/nestedscales
+[submodule "timescales"]
+	path = timescales
+	url = https://github.com/optimal2050/timescales
